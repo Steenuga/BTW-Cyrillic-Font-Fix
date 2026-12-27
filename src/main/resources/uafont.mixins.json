@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "uafont.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["FontRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

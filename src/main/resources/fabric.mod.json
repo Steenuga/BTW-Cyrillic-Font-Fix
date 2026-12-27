@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "uafontfix",
+  "version": "1.0.0",
+  "name": "UA Font Fix",
+  "description": "Ширина й тінь Unicode-шрифту в BTW CE 3.1.1",
+  "environment": "client",
+  "mixins": ["uafont.mixins.json"],
+  "depends": { "minecraft": "1.6.4", "btw": ">=3.1.1" }
+}
